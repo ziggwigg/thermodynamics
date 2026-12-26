@@ -3,7 +3,7 @@
 
 ## Syllabus
 
-- [01. Basic Concepts & Properties](#01-basic-concepts--properties)
+- [01. Introduction and Basic Concepts](#01-Introduction--Basic-Concepts)
 - [02. Properties of Pure Substances](#02-properties-of-pure-substances)
 - [03. First Law & Closed Systems](#03-first-law--closed-systems)
 - [04. Control Volume & Open Systems](#04-control-volume--open-systems)
